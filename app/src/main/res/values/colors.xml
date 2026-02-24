@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🌸 Primary App Background -->
+    <color name="background_primary">#F3E8FF</color> <!-- Soft Lavender -->
+
+    <!-- 🟪 Card / Product Tiles -->
+    <color name="background_card">#FFF8F0</color> <!-- Soft Muted Lavender -->
+
+    <!-- 🎨 Text Colors -->
+    <color name="text_primary">#191970</color> <!-- Midnight Blue -->
+    <color name="text_secondary">#5D3FD3</color> <!-- Deep Purple -->
+
+    <!-- 🌟 Accent Colors -->
+    <color name="accent">#5D3FD3</color> <!-- Deep Purple -->
+    <color name="accent_light">#EAD9FF</color> <!-- Light Lavender Accent -->
+
+    <!-- 🛒 Cart Icon Color -->
+    <color name="cart_blue">#40E0D0</color> <!-- Turquoise -->
+
+    <!-- ❤️ Wishlist Favorite Icon -->
+    <color name="favorite_red">#FF69B4</color> <!-- Hot Pink -->
+
+    <!-- 💸 Price Tags -->
+    <color name="price_highlight">#FF6B6B</color> <!-- Bright Coral -->
+
+    <!-- ⬇️ Bottom Navigation -->
+    <color name="nav_icon_selected">#5D3FD3</color> <!-- Deep Purple -->
+    <color name="nav_icon_unselected">#999999</color> <!-- Gray -->
+
+    <!-- 🧾 SearchView Background -->
+    <color name="search_background">#EAD9FF</color> <!-- Light Lavender -->
+    <color name="search_icon">#5D3FD3</color>
+    <color name="white" /> <!-- Deep Purple -->
+
+</resources>
+

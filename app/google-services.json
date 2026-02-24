@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378093670788",
+    "project_id": "online-retail-store-f1963",
+    "storage_bucket": "online-retail-store-f1963.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378093670788:android:eaf12a5817e4d538c0cdd1",
+        "android_client_info": {
+          "package_name": "com.example.shoppingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYZ494IGErAINdEYWXC4dY1YzcCmMv2jE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
